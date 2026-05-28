@@ -1,0 +1,22 @@
+# Core Data Processing & Machine Learning
+numpy
+pandas
+scikit-learn
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Computer Vision & Image Processing
+opencv-python
+Pillow
+
+# Natural Language Processing
+nltk
+spacy
+
+# Jupyter & Environment Management
+jupyter
+ipykernel
